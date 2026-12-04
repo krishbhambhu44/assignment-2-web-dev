@@ -1,0 +1,71 @@
+/* One shared stylesheet for the Student Profile and Course Information sections. */
+:root {
+    --cream: #f5f0e7;
+    --paper: #fffdf8;
+    --ink: #29332d;
+    --muted: #73786f;
+    --green: #34483b;
+    --coral: #b75f43;
+    --sand: #e9d8c4;
+    --line: #ded6c9;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, sans-serif; line-height: 1.65; }
+.container { width: min(1050px, 88%); margin: auto; }
+.site-header { background: var(--green); color: white; }
+.header-row { min-height: 75px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { color: white; font-size: 2rem; font-weight: bold; text-decoration: none; }
+.brand span { color: #e79a78; }
+nav { display: flex; flex-wrap: wrap; gap: 22px; }
+nav a { color: white; text-decoration: none; font-size: .9rem; }
+nav a:hover { color: #efb397; }
+.page-intro { background: var(--cream); padding: 75px 0; }
+.eyebrow { color: var(--coral); font-size: .72rem; font-weight: bold; letter-spacing: .14em; margin: 0 0 10px; }
+h1, h2, h3 { line-height: 1.2; }
+.page-intro h1 { font: 600 clamp(2.8rem, 6vw, 4.8rem)/1.08 Georgia, serif; margin: 0; letter-spacing: -.04em; }
+.page-intro h1 em { color: var(--coral); }
+.page-intro p:last-child { color: var(--muted); }
+.section { padding-top: 65px; padding-bottom: 65px; }
+.section-heading { margin-bottom: 25px; }
+.section-heading h2, .two-column h2 { font: 600 clamp(2rem, 4vw, 3rem) Georgia, serif; margin: 0; }
+.profile-card { display: flex; align-items: center; gap: 35px; max-width: 850px; margin: auto; padding: 30px; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(41,51,45,.06); }
+.profile-card img { width: 180px; height: 180px; object-fit: cover; border-radius: 50%; }
+.profile-details h3 { font: 600 2rem Georgia, serif; margin: 12px 0 3px; }
+.profile-details p { color: var(--muted); }
+.course-name { color: var(--ink) !important; font-weight: bold; }
+.tag { display: inline-block; background: var(--sand); color: #684a3d; padding: 5px 10px; border-radius: 20px; font-size: .68rem; letter-spacing: .08em; }
+.small-link, .button-link { display: inline-block; color: var(--coral); font-weight: bold; text-decoration: none; margin-top: 8px; }
+.soft-section, .course-section { background: var(--cream); }
+.two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+.section-copy { color: var(--muted); }
+.skill-list, .plain-list { padding-left: 22px; }
+.skill-list li, .plain-list li { padding: 6px 0; }
+.goal-list { max-width: 800px; padding-left: 25px; }
+.goal-list li { padding: 10px 0 10px 8px; border-bottom: 1px solid var(--line); }
+.course-card { display: grid; grid-template-columns: 1fr 1fr; background: var(--paper); border: 1px solid var(--line); }
+.course-card > img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; }
+.course-details { padding: 30px; }
+.course-details h3 { font: 600 1.8rem Georgia, serif; margin: 14px 0; }
+.course-details p { color: var(--muted); }
+.button-link { background: var(--green); color: white; padding: 11px 16px; }
+.button-link:hover { background: var(--coral); }
+.table-title { font: 600 1.8rem Georgia, serif; margin: 45px 0 0; }
+.table-note { color: var(--muted); font-size: .85rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; background: var(--paper); }
+th, td { border: 1px solid var(--line); padding: 12px; text-align: left; }
+th { background: var(--green); color: white; }
+footer { background: var(--green); color: white; padding: 20px 0; }
+.footer-row { display: flex; justify-content: space-between; gap: 15px; font-size: .82rem; }
+.footer-row a { color: #efb397; }
+@media (max-width: 700px) {
+    .header-row { padding: 15px 0; align-items: flex-start; flex-direction: column; }
+    nav { gap: 10px 16px; }
+    .profile-card, .course-card { display: flex; flex-direction: column; align-items: stretch; }
+    .profile-card { text-align: center; }
+    .profile-card img { margin: auto; }
+    .two-column { grid-template-columns: 1fr; gap: 25px; }
+    .course-card > img { min-height: 200px; max-height: 260px; }
+    .footer-row { flex-direction: column; }
+}
